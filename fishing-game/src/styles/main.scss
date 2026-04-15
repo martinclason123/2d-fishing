@@ -1,0 +1,42 @@
+html {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+}
+body {
+  height: 100vh;
+}
+
+#sky {
+  background: linear-gradient(#779ac0, #abf2fc);
+  height: 20vh;
+}
+
+#water {
+  height: 80vh;
+  position: relative;
+  z-index: 1;
+
+  .color {
+    position: absolute;
+    inset: 0;
+    // background: linear-gradient(#0189af, #030929);
+    background: #52caeb;
+    background: #a0ccd9;
+    background: linear-gradient(
+      -180deg,
+      rgba(160, 204, 217, 0.67) 0%,
+      rgba(120, 166, 179, 1) 5%,
+      rgba(3, 9, 41, 1) 68%
+    );
+    z-index: 1;
+  }
+}
+
+#boat {
+  width: 10vw;
+  position: absolute;
+  top: -2.5vw;
+}
