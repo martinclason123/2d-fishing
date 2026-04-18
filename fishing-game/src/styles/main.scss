@@ -42,6 +42,17 @@ body {
   transition:
     left 300ms ease-in-out,
     right 300ms ease-in-out;
+
+  #tip {
+    position: absolute;
+    top: 0;
+    left: 58.5%;
+    width: 0.01vw;
+    height: 6px;
+    background: #fff;
+    transition: height 150ms ease;
+    z-index: 9;
+  }
 }
 
 .mirrored {
